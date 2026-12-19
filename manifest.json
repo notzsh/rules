@@ -228,7 +228,7 @@
       },
       "path": "surge/ads.list",
       "rules": 872,
-      "sha256": "b7e888dd29e3f40f39c2b91ab451511522c40038631c671374b85c0804822e00"
+      "sha256": "6ca677ffdda2c43cd9ad54166d1dcc0b5cac454ea88d716ae91465ed3e08c717"
     },
     {
       "bytes": 2473,
@@ -239,7 +239,7 @@
       },
       "path": "surge/ai.list",
       "rules": 79,
-      "sha256": "198a43fd1c868c872cc24982517724745aa7f560080cc1ac59bef03ccbfa64ae"
+      "sha256": "a7801cc9aaf74278f09f5337ebaad8519e9917da17834434d66dae8b3ab5f456"
     },
     {
       "bytes": 1529,
@@ -248,7 +248,7 @@
       },
       "path": "surge/app-clean.list",
       "rules": 50,
-      "sha256": "59b76b031a2002ec008fdce1464124f514ab5dbe99d783b44aaac711e31f37f2"
+      "sha256": "eeaca7045f66ea7c52e696e35d5899351907f342f55ce4d15724545b142cf498"
     },
     {
       "bytes": 53490,
@@ -260,7 +260,7 @@
       },
       "path": "surge/apple.list",
       "rules": 1671,
-      "sha256": "e66bd6ef282f3e8a9494ce5c27f05273dff2b589b5cfac7cac21085519b0a6ce"
+      "sha256": "89abbbd45601128441509d713e85790bbe4c3e39a70d19046cc415083608b951"
     },
     {
       "bytes": 1505591,
@@ -270,7 +270,7 @@
       },
       "path": "surge/china.list",
       "rules": 110320,
-      "sha256": "a1b5ec607a8e1e690dbbb4e77452a5f700ec3fcae9c2d24c2452dfd680db27a9"
+      "sha256": "32ca04b95ca9d0905cba4b5100209eb9c1a719ca764d13b8856b143ad77e7801"
     },
     {
       "bytes": 546,
@@ -279,7 +279,7 @@
       },
       "path": "surge/crypto.list",
       "rules": 19,
-      "sha256": "e1da4af7afb877d52e3c9ca5908a0c1b74096f660122414e7b1a67c34fce03bc"
+      "sha256": "7724c4f14ce04b737d2ba069a4ded4887ecb2a02dd1ef56e004e2e6b14c2f82a"
     },
     {
       "bytes": 83,
@@ -288,7 +288,7 @@
       },
       "path": "surge/direct.list",
       "rules": 1,
-      "sha256": "afbedd6800f929520efa8f676abd78990bc2680ded4009bead8c62a0f2ed6e65"
+      "sha256": "5a6fbd67d84a4dc8c001c4f4d47bbd5bdccc35c8bb256a393763c1f855d887ee"
     },
     {
       "bytes": 366,
@@ -297,7 +297,7 @@
       },
       "path": "surge/finance.list",
       "rules": 11,
-      "sha256": "1ab6460bb4ded0cf40559f6e5aa360f5181bd943a6d203197d60c39a09b895af"
+      "sha256": "4df44930812b75fd56ff21eb1a06b7a6e2e267054247a2f941f6052493d8f7d1"
     },
     {
       "bytes": 2605,
@@ -307,7 +307,7 @@
       },
       "path": "surge/github.list",
       "rules": 64,
-      "sha256": "660bef6df5c40efaf9113256949543f46660042c631b5b2e1bf6e9bb75fe7b8a"
+      "sha256": "478a597f809cfc29e691175f82dfe0ec9a4bcced3d54d2eb206d59f92e77d780"
     },
     {
       "bytes": 132,
@@ -316,7 +316,7 @@
       },
       "path": "surge/global.list",
       "rules": 3,
-      "sha256": "a46388057d73b7df19bf54f794d7661ac6bc0690be7dadb617712c7f79726451"
+      "sha256": "09560c8330aaf5559bd1b80714a95fa5cb3de40f8178ca50e4b97d005dec85fb"
     },
     {
       "bytes": 400,
@@ -325,7 +325,7 @@
       },
       "path": "surge/google-fcm.list",
       "rules": 12,
-      "sha256": "250e3f19707076b2a8c431d7c99193302c90e12c83f3b437ea257ade42601ec0"
+      "sha256": "ff8fa7da2fd3fd054f03486943d97a9cae354835d89f83b4bf8a51a84d47fae6"
     },
     {
       "bytes": 23692,
@@ -335,7 +335,7 @@
       },
       "path": "surge/google.list",
       "rules": 847,
-      "sha256": "9d07de097ee0c7a4de6b07193588d24792cbde0bbbbf1c12993ddae3b6126286"
+      "sha256": "f75a94fe2643e0182484d60d95f8b2d37c27e54da4a17688516f1972124a1387"
     },
     {
       "bytes": 42657,
@@ -347,7 +347,7 @@
       },
       "path": "surge/media.list",
       "rules": 1368,
-      "sha256": "e6155744a9c8d3aabe15ba1950f263725ffa5e63592e7d7616a49b94624f7f50"
+      "sha256": "2eeaa956894829e2918ca7356326150e641dfbdff7cb63b873b2d1975175fbe8"
     },
     {
       "bytes": 21621,
@@ -358,7 +358,7 @@
       },
       "path": "surge/microsoft.list",
       "rules": 689,
-      "sha256": "0fbe2fdfe098c268f15d95225667ece13598806d5556c62e416ed3d86cd5e47c"
+      "sha256": "49411d00a4f3a296cb2417d9a50a13eb3b6f8554e5fb7289541f7c73e6415d7d"
     },
     {
       "bytes": 680,
@@ -368,7 +368,7 @@
       },
       "path": "surge/steam-cn.list",
       "rules": 19,
-      "sha256": "91c921e8826311f67c6dc1666b5dee838504d9882d1b4fc892774b6a0c3482ad"
+      "sha256": "042277c92d1f4ff6de6f6bdc5c7f90d122587a103cf9eae9b6507921da50a926"
     },
     {
       "bytes": 1462,
@@ -378,7 +378,7 @@
       },
       "path": "surge/steam.list",
       "rules": 42,
-      "sha256": "47591ce426c8f1eda124e125c25163d1b1ecb8296f8a93a9e26d9292641e46c7"
+      "sha256": "128f448ab8b52ef43ecd974afd365ae8117b6f2bd7fe4d95471f63aa95ad8c10"
     },
     {
       "bytes": 1030,
@@ -389,7 +389,7 @@
       },
       "path": "surge/telegram.list",
       "rules": 33,
-      "sha256": "5349459a89c43285cd68e3812818bb57780d363858d1fffd4cb772c07f4f980b"
+      "sha256": "240c967ecd35e25d67525bd5ea9a7299e4da064c5603c07bbe483e7d28636212"
     },
     {
       "bytes": 571,
@@ -399,11 +399,11 @@
       },
       "path": "surge/us.list",
       "rules": 19,
-      "sha256": "9b16767b1927271533758ba4abfb618d6d9ab5e2cb6ccbc0b3e644d72351e15a"
+      "sha256": "361644ebbdf052ef7a445a9d8f83eee7ac6bcbf1f627d0fc8b19f5e4cba1b185"
     }
   ],
-  "artifactsCommit": "fcba35a48442f307cc177cded983ddbeb2737049",
-  "privateCommit": "97ff14a3aa5fbeb0822d97c411223a85ea4e11cf",
+  "artifactsCommit": "3a835f980cf30fdfd30367ceaff73215268489e2",
+  "privateCommit": "f46135512e7974b59a30dc06b60017cf4d747118",
   "ruleOrder": [
     "finance",
     "direct",
