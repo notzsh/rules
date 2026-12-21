@@ -228,7 +228,7 @@
       },
       "path": "surge/ads.list",
       "rules": 872,
-      "sha256": "6ca677ffdda2c43cd9ad54166d1dcc0b5cac454ea88d716ae91465ed3e08c717"
+      "sha256": "91cf12a35425dd94958fb0dac33b7044eab468a0888961ef21215c3a5c9ba930"
     },
     {
       "bytes": 2473,
@@ -260,7 +260,7 @@
       },
       "path": "surge/apple.list",
       "rules": 1671,
-      "sha256": "89abbbd45601128441509d713e85790bbe4c3e39a70d19046cc415083608b951"
+      "sha256": "ec7d33476c5a93b043a0cfe0982f8be7ee3f696288b083eb958c8b345bec6902"
     },
     {
       "bytes": 1505591,
@@ -270,7 +270,7 @@
       },
       "path": "surge/china.list",
       "rules": 110320,
-      "sha256": "32ca04b95ca9d0905cba4b5100209eb9c1a719ca764d13b8856b143ad77e7801"
+      "sha256": "f39e67cef9d86d6c01dea0e098f548e7d98a20f7f56ffb9cfd7b644c4cfa5706"
     },
     {
       "bytes": 546,
@@ -335,7 +335,7 @@
       },
       "path": "surge/google.list",
       "rules": 847,
-      "sha256": "f75a94fe2643e0182484d60d95f8b2d37c27e54da4a17688516f1972124a1387"
+      "sha256": "8477e44aa8b0b6fd684483cc4e938bd11ae227a3eb9396e371eaa8455fa19387"
     },
     {
       "bytes": 42657,
@@ -347,7 +347,7 @@
       },
       "path": "surge/media.list",
       "rules": 1368,
-      "sha256": "2eeaa956894829e2918ca7356326150e641dfbdff7cb63b873b2d1975175fbe8"
+      "sha256": "fb7975a8ba5e586bd8b5c598fe890a0b2e19cc4234cf05cae5164c826804388d"
     },
     {
       "bytes": 21621,
@@ -358,7 +358,7 @@
       },
       "path": "surge/microsoft.list",
       "rules": 689,
-      "sha256": "49411d00a4f3a296cb2417d9a50a13eb3b6f8554e5fb7289541f7c73e6415d7d"
+      "sha256": "38f7eb22fd2e609b76c22879f686823a8e4cd26527b19b255eb99a8027b0eac4"
     },
     {
       "bytes": 680,
@@ -402,8 +402,8 @@
       "sha256": "361644ebbdf052ef7a445a9d8f83eee7ac6bcbf1f627d0fc8b19f5e4cba1b185"
     }
   ],
-  "artifactsCommit": "3a835f980cf30fdfd30367ceaff73215268489e2",
-  "privateCommit": "f46135512e7974b59a30dc06b60017cf4d747118",
+  "artifactsCommit": "9f153482f0882da10cd645b5c652726a4af2ad60",
+  "privateCommit": "dc13345392c2766151da89b7c17457c4b0e57190",
   "ruleOrder": [
     "finance",
     "direct",
